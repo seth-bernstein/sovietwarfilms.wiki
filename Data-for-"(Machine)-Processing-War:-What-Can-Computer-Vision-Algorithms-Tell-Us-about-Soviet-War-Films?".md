@@ -1,4 +1,4 @@
-### Average Brightness per Frame with Standard Deviation: 
+### Average Brightness per Frame with Standard Deviation
 
 [File with Data](https://github.com/seth-bernstein/sovietwarfilms/blob/main/brightness_per_frame.csv)
 
