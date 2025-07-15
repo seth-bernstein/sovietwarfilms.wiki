@@ -1,5 +1,7 @@
 ### Average Brightness per Frame with Standard Deviation
 
+[PowerPoint](https://github.com/seth-bernstein/sovietwarfilms/raw/refs/heads/main/ASEEES%202023%20WWII%20Film%20Presentation.pptx)
+
 [File with Data](https://github.com/seth-bernstein/sovietwarfilms/blob/main/brightness_per_frame.csv)
 
 [Scatter Plot: Average Brightness vs. Standard Deviation of Brightness](https://public.flourish.studio/visualisation/15494691/)
